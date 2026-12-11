@@ -196,7 +196,7 @@ Run `brew install --cask cavoco/tap/preview3mf` or [download manually](https://g
 
 ### [Mardo](https://mardo.app/quicklook/)
 
-> Native Core Text Markdown, MDX, Quarto, and R Markdown Quick Look (no WebView) with selectable text, live AI reload, native math, Mermaid, Finder thumbnails, local MCP, and a free reader that launches faster than NSTextView and opens 50 GiB files in ~45 MiB RAM
+> Fast, free native macOS Markdown Quick Look & viewer, no WebViews. Launches faster than Apple's own NSTextView, opens 50 GiB files in less than 50 MB RAM with sub-13 ms jumps, and reads AI Markdown live while it's being edited (with Claude Code MCP support).
 
 Run `brew install --cask flooflogic/tap/mardo` or [download manually](https://github.com/FloofLogic/mardo/releases/latest)
 
