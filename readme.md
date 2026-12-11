@@ -196,7 +196,7 @@ Run `brew install --cask cavoco/tap/preview3mf` or [download manually](https://g
 
 ### [Mardo](https://mardo.app/quicklook/)
 
-> Fast, free native macOS Markdown Quick Look & viewer, no WebViews. Launches faster than Apple's own NSTextView, opens 50 GiB files in less than 50 MB RAM with sub-13 ms jumps, and reads AI Markdown live while it's being edited (with Claude Code MCP support).
+> Fast, free native macOS Markdown Quick Look & viewer, no WebViews. Launches faster than Apple's own NSTextView, opens 50 GiB files in less than 50 MB RAM with sub-13 ms jumps, reads AI Markdown live with Claude Code MCP, and includes a powerful plugin API for customization.
 
 Run `brew install --cask flooflogic/tap/mardo` or [download manually](https://github.com/FloofLogic/mardo/releases/latest)
 
